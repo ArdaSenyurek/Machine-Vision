@@ -1,1 +1,0 @@
-/usr/bin/clang++ -stdlib=libc++ -g -Xlinker --dependency-file=CMakeFiles/exercise_1.dir/link.d CMakeFiles/exercise_1.dir/main.cpp.o CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o -o exercise_1  -lfreeimage

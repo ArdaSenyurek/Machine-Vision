@@ -1,9 +1,8 @@
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
-  /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/FreeImageHelper.cpp \
-  /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/FreeImageHelper.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/string \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/max.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/comp.h \
+CMakeFiles/exercise_1.dir/src/main.cpp.o: \
+  /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/src/main.cpp \
+  /usr/lib/llvm-18/bin/../include/c++/v1/iostream \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__assert \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__assertion_handler \
   /usr/lib/llvm-18/bin/../include/c++/v1/__config \
   /usr/lib/llvm-18/bin/../include/c++/v1/__config_site \
   /usr/include/features.h /usr/include/features-time64.h \
@@ -13,33 +12,28 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/integral_constant.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/operation_traits.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/comp_ref_type.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__assert \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__assertion_handler \
   /usr/lib/llvm-18/bin/../include/c++/v1/__verbose_abort \
   /usr/lib/llvm-18/bin/../include/c++/v1/__availability \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/declval.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/max_element.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/iterator_traits.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/arithmetic.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_floating_point.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/version \
+  /usr/lib/llvm-18/bin/../include/c++/v1/ios \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/ios.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/string.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/memory_resource.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__ios/fpos.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__locale \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/shared_ptr.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/compare_three_way.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/three_way_comparable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/common_comparison_category.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/ordering.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/enable_if.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_same.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/integral_constant.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cstddef \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_integral.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_cv.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_const.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_volatile.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_integral.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_signed.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_arithmetic.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_signed_integer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_unsigned_integer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/convertible_to.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_convertible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_array.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/cstddef \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/enable_if.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/version \
   /usr/lib/llvm-18/bin/../include/c++/v1/stddef.h \
   /usr/lib/llvm-18/lib/clang/18/include/stddef.h \
   /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h \
@@ -49,26 +43,16 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h \
   /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h \
   /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/common_reference_with.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/convertible_to.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_convertible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_array.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_function.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_const.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_reference.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_void.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_same.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_reference.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/destructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_destructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_destructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_all_extents.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_scalar.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_enum.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_member_pointer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_member_function_pointer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_null_pointer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_pointer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/copyable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/common_reference_with.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/declval.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/same_as.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/common_reference.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/common_type.h \
@@ -86,143 +70,45 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/copy_cvref.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/add_lvalue_reference.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/add_rvalue_reference.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/make_const_lvalue_ref.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/forward.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/movable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/swappable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/class_or_enum.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_class.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_union.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/extent.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_move_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_move_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/exchange.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/move.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_copy_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__undef_macros \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/swap.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_move_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_move_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_swappable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/nat.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_object.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/equality_comparable.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/boolean_testable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/forward.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/make_const_lvalue_ref.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/totally_ordered.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/pair.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/incrementable_traits.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_primary_template.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_valid_expansion.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/make_signed.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/apply_cv.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_volatile.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/type_list.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/readable_traits.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/disjunction.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/initializer_list \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/min.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/min_element.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/identity.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__exception/exception.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/binary_function.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/operations.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/unary_function.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/operation_traits.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__functional/reference_wrapper.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__functional/invoke.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/invoke.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/apply_cv.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_volatile.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_base_of.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_core_convertible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_member_function_pointer.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_member_object_pointer.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_reference_wrapper.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/nat.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__functional/weak_result_type.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/binary_function.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/unary_function.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/addressof.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_callable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/remove.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find_segment_if.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/segmented_iterator.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/unwrap_iter.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/pointer_traits.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/conjunction.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__bit/countr.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__bit/rotate.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/limits \
-  /usr/lib/llvm-18/bin/../include/c++/v1/type_traits \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/hash.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/aligned_storage.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/aligned_union.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/alignment_of.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/can_extract_key.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_const_ref.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/dependent_type.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/has_unique_object_representation.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/has_virtual_destructor.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_abstract.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_aggregate.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_bounded_array.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_char_like_type.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_standard_layout.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivial.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_compound.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_fundamental.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_constant_evaluated.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_copy_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_default_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_empty.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_final.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_implicitly_default_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_literal_type.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_convertible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/lazy.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_copy_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_copy_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_default_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_pod.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_polymorphic.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_scoped_enum.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/underlying_type.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_specialization.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_copy_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_copy_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_copyable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/cstdint \
-  /usr/lib/llvm-18/bin/../include/c++/v1/stdint.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdint.h /usr/include/stdint.h \
-  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
-  /usr/include/x86_64-linux-gnu/bits/types.h \
-  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
-  /usr/include/x86_64-linux-gnu/bits/time64.h \
-  /usr/include/x86_64-linux-gnu/bits/wchar.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_default_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_destructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_move_assignable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_move_constructible.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_unbounded_array.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_unsigned.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/make_unsigned.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/maybe_const.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/negation.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/rank.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_pointer.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/result_of.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/type_identity.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/unwrap_ref.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__bit/invert_if.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/bit_reference.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__string/constexpr_c_functions.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/construct_at.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/ostream.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/access.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocation_guard.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator_traits.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/construct_at.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/voidify.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/move.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_copy_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_move_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__undef_macros \
   /usr/lib/llvm-18/bin/../include/c++/v1/new \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__exception/exception.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/cstdlib \
   /usr/lib/llvm-18/bin/../include/c++/v1/stdlib.h /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/waitflags.h \
   /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
   /usr/include/x86_64-linux-gnu/bits/floatn.h \
@@ -230,11 +116,15 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
   /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
-  /usr/include/endian.h /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h /usr/include/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
   /usr/include/x86_64-linux-gnu/bits/endianness.h \
   /usr/include/x86_64-linux-gnu/bits/byteswap.h \
   /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
@@ -252,66 +142,144 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
   /usr/include/alloca.h \
   /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/datasizeof.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_always_bitcastable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_equality_comparable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_lexicographically_comparable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/is_pointer_in_range.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/cwchar \
-  /usr/lib/llvm-18/bin/../include/c++/v1/cwctype \
-  /usr/lib/llvm-18/bin/../include/c++/v1/cctype \
-  /usr/lib/llvm-18/bin/../include/c++/v1/ctype.h /usr/include/ctype.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/wctype.h /usr/include/wctype.h \
-  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
-  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/wchar.h /usr/include/wchar.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdarg.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h \
-  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find_if.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/remove_if.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__format/enable_insertable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/hash.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/sfinae_helpers.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/tuple.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/make_tuple_types.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/type_traits \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/hash.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/aligned_storage.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/type_list.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/aligned_union.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/alignment_of.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/can_extract_key.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/pair.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_const_ref.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/conjunction.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/dependent_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/disjunction.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/extent.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/has_unique_object_representation.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_all_extents.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/has_virtual_destructor.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_abstract.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_aggregate.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_arithmetic.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_floating_point.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_bounded_array.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_callable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_char_like_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_standard_layout.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivial.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_class.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_compound.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_fundamental.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_null_pointer.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_constant_evaluated.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_copy_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_default_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_destructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_empty.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_enum.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_final.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_implicitly_default_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_literal_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_member_pointer.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_move_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_move_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_convertible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/lazy.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_copy_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_copy_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_default_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_destructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_scalar.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_pointer.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_nothrow_move_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_object.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_union.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_pod.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_polymorphic.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_scoped_enum.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/underlying_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_signed.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_specialization.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_swappable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_copy_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_copy_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_copyable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cstdint \
+  /usr/lib/llvm-18/bin/../include/c++/v1/stdint.h \
+  /usr/lib/llvm-18/lib/clang/18/include/stdint.h /usr/include/stdint.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_default_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_destructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_move_assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_move_constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_unbounded_array.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_unsigned.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/make_signed.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/make_unsigned.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/maybe_const.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/negation.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/rank.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/remove_pointer.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/result_of.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/type_identity.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/unwrap_ref.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/pointer_traits.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/limits \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocate_at_least.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator_destructor.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/auto_ptr.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/compressed_pair.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/get.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/copyable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/assignable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/constructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/destructible.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/movable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/swappable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/class_or_enum.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/exchange.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/swap.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/array.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/subrange.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/tuple.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_element.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_indices.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/integer_sequence.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_types.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_size.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_like_ext.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/pair.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/common_comparison_category.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/ordering.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/synth_three_way.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/three_way_comparable.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/different_from.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/get.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/subrange.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/pair_like.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_like.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/piecewise_construct.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/cstring \
-  /usr/lib/llvm-18/bin/../include/c++/v1/string.h /usr/include/string.h \
-  /usr/include/strings.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/string.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/memory_resource.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__ios/fpos.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/ios.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/distance.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/uninitialized_algorithms.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/copy.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/copy_move_common.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/iterator_operations.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/iter_swap.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/ranges_iterator_concept.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/concepts.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/arithmetic.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_signed_integer.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_unsigned_integer.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/derived_from.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/invocable.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/predicate.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/regular.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/semiregular.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/relation.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/incrementable_traits.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_primary_template.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_valid_expansion.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/iter_move.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/iterator_traits.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/readable_traits.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/advance.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/convert_to_integral.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/unreachable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/distance.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/access.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/enable_borrowed_range.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/auto_cast.h \
@@ -319,35 +287,56 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/data.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/enable_view.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/size.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/reverse_iterator.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/compare_three_way_result.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/advance.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/convert_to_integral.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/unreachable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/initializer_list \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/iter_swap.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/iterator.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/next.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/prev.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/unwrap_iter.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/unwrap_range.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/pair.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/synth_three_way.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__concepts/different_from.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/pair_like.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_like.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_size.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/sfinae_helpers.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/make_tuple_types.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tuple/tuple_like_ext.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__string/constexpr_c_functions.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/datasizeof.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_always_bitcastable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_equality_comparable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__type_traits/is_trivially_lexicographically_comparable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/is_pointer_in_range.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/comp.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/for_each_segment.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/segmented_iterator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/min.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/comp_ref_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/min_element.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/identity.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/move.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/reverse_iterator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/compare_three_way_result.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/iterator.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/subrange.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/dangling.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/view_interface.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/empty.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/wrap_iter.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocate_at_least.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator_traits.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/compressed_pair.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/swap_allocator.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory_resource/polymorphic_allocator.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory_resource/memory_resource.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/exception_guard.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/unique_ptr.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/hash.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cstring \
+  /usr/lib/llvm-18/bin/../include/c++/v1/string.h /usr/include/string.h \
+  /usr/include/strings.h /usr/lib/llvm-18/bin/../include/c++/v1/typeinfo \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/memory_order.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__mutex/once_flag.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/tuple \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator_arg_t.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/uses_allocator.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/compare \
   /usr/lib/llvm-18/bin/../include/c++/v1/__compare/compare_partial_order_fallback.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__compare/partial_order.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__compare/compare_three_way.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__compare/weak_order.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__compare/strong_order.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__bit/bit_cast.h \
@@ -389,17 +378,17 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/exception \
   /usr/lib/llvm-18/bin/../include/c++/v1/__exception/exception_ptr.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__exception/operations.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/typeinfo \
   /usr/lib/llvm-18/bin/../include/c++/v1/__exception/nested_exception.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__exception/terminate.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/iosfwd \
   /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/fstream.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/istream.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/ostream.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/sstream.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/streambuf.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__std_mbstate_t.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/utility \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/as_const.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/as_lvalue.h \
@@ -408,17 +397,43 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/in_place.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/rel_ops.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__utility/to_underlying.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/no_destroy.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cctype \
+  /usr/lib/llvm-18/bin/../include/c++/v1/ctype.h /usr/include/ctype.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/clocale \
+  /usr/lib/llvm-18/bin/../include/c++/v1/locale.h /usr/include/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/string \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/max.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/max_element.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/remove.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find_segment_if.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__bit/countr.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__bit/rotate.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__bit/invert_if.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__fwd/bit_reference.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cwchar \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cwctype \
+  /usr/lib/llvm-18/bin/../include/c++/v1/wctype.h /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/wchar.h /usr/include/wchar.h \
+  /usr/lib/llvm-18/lib/clang/18/include/stdarg.h \
+  /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find_if.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/remove_if.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__format/enable_insertable.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/wrap_iter.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/swap_allocator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory_resource/polymorphic_allocator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__memory_resource/memory_resource.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/container_compatible_range.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__ranges/from_range.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__string/char_traits.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/copy_n.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/copy.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/copy_move_common.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/iterator_operations.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/iter_swap.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/ranges_iterator_concept.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/unwrap_range.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/for_each_segment.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/fill_n.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/find_end.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/search.h \
@@ -480,7 +495,6 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/contention_t.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/cxx_atomic_impl.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/is_always_lock_free.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/memory_order.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__chrono/duration.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/ratio \
   /usr/lib/llvm-18/bin/../include/c++/v1/__thread/poll_with_backoff.h \
@@ -507,7 +521,6 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/include/x86_64-linux-gnu/bits/setjmp.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/check_memory_order.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__functional/operations.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/atomic_lock_free.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/atomic_flag.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__atomic/atomic_init.h \
@@ -540,19 +553,12 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__iterator/unreachable_sentinel.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/memory \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/align.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocation_guard.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/assume_aligned.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/auto_ptr.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/concepts.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/ranges_construct_at.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/ranges_uninitialized_algorithms.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/in_out_result.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/uninitialized_algorithms.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/move.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/raw_storage_iterator.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/shared_ptr.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/allocator_destructor.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__memory/unique_ptr.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/temporary_buffer.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__memory/uses_allocator_construction.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__algorithm/for_each_n.h \
@@ -762,18 +768,6 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__bit/byteswap.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__bit/endian.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__bit/has_single_bit.h \
-  /usr/include/FreeImage.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/inttypes.h \
-  /usr/lib/llvm-18/lib/clang/18/include/inttypes.h \
-  /usr/include/inttypes.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/iostream \
-  /usr/lib/llvm-18/bin/../include/c++/v1/ios \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__locale \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__mutex/once_flag.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/__utility/no_destroy.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/clocale \
-  /usr/lib/llvm-18/bin/../include/c++/v1/locale.h /usr/include/locale.h \
-  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__system_error/error_category.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__system_error/error_code.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__system_error/errc.h \
@@ -876,4 +870,318 @@ CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: \
   /usr/lib/llvm-18/bin/../include/c++/v1/__format/formatter_pointer.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__format/formatter_string.h \
   /usr/lib/llvm-18/bin/../include/c++/v1/__format/formatter_tuple.h \
-  /usr/lib/llvm-18/bin/../include/c++/v1/print /usr/include/unistd.h
+  /usr/lib/llvm-18/bin/../include/c++/v1/print /usr/include/unistd.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/fstream \
+  /usr/lib/llvm-18/bin/../include/c++/v1/filesystem \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/copy_options.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/directory_entry.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/file_status.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/file_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/perms.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/file_time_type.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__chrono/file_clock.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/filesystem_error.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/path.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/iomanip \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/operations.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/perm_options.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/space_info.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/directory_iterator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/directory_options.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/path_iterator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/recursive_directory_iterator.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__filesystem/u8path.h \
+  /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/include/Eigen.h \
+  /usr/include/eigen3/Eigen/Dense /usr/include/eigen3/Eigen/Core \
+  /usr/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h \
+  /usr/include/eigen3/Eigen/src/Core/util/Macros.h \
+  /usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h \
+  /usr/lib/llvm-18/lib/clang/18/include/mmintrin.h \
+  /usr/lib/llvm-18/lib/clang/18/include/emmintrin.h \
+  /usr/lib/llvm-18/lib/clang/18/include/xmmintrin.h \
+  /usr/lib/llvm-18/lib/clang/18/include/mm_malloc.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/complex \
+  /usr/lib/llvm-18/bin/../include/c++/v1/sstream \
+  /usr/include/eigen3/Eigen/src/Core/util/MKL_support.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/cassert /usr/include/assert.h \
+  /usr/include/eigen3/Eigen/src/Core/util/Constants.h \
+  /usr/include/eigen3/Eigen/src/Core/util/Meta.h \
+  /usr/include/eigen3/Eigen/src/Core/util/ForwardDeclarations.h \
+  /usr/include/eigen3/Eigen/src/Core/util/StaticAssert.h \
+  /usr/include/eigen3/Eigen/src/Core/util/XprHelper.h \
+  /usr/include/eigen3/Eigen/src/Core/util/Memory.h \
+  /usr/include/eigen3/Eigen/src/Core/util/IntegralConstant.h \
+  /usr/include/eigen3/Eigen/src/Core/util/SymbolicIndex.h \
+  /usr/include/eigen3/Eigen/src/Core/NumTraits.h \
+  /usr/include/eigen3/Eigen/src/Core/MathFunctions.h \
+  /usr/include/eigen3/Eigen/src/Core/GenericPacketMath.h \
+  /usr/include/eigen3/Eigen/src/Core/MathFunctionsImpl.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/ConjHelper.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/Half.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/BFloat16.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/TypeCasting.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/SSE/TypeCasting.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/SSE/MathFunctions.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/SSE/Complex.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/Settings.h \
+  /usr/include/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h \
+  /usr/include/eigen3/Eigen/src/Core/functors/TernaryFunctors.h \
+  /usr/include/eigen3/Eigen/src/Core/functors/BinaryFunctors.h \
+  /usr/include/eigen3/Eigen/src/Core/functors/UnaryFunctors.h \
+  /usr/include/eigen3/Eigen/src/Core/functors/NullaryFunctors.h \
+  /usr/include/eigen3/Eigen/src/Core/functors/StlFunctors.h \
+  /usr/include/eigen3/Eigen/src/Core/functors/AssignmentFunctors.h \
+  /usr/include/eigen3/Eigen/src/Core/util/IndexedViewHelper.h \
+  /usr/include/eigen3/Eigen/src/Core/util/ReshapedHelper.h \
+  /usr/include/eigen3/Eigen/src/Core/ArithmeticSequence.h \
+  /usr/include/eigen3/Eigen/src/Core/IO.h \
+  /usr/include/eigen3/Eigen/src/Core/DenseCoeffsBase.h \
+  /usr/include/eigen3/Eigen/src/Core/DenseBase.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/CommonCwiseUnaryOps.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/BlockMethods.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/IndexedViewMethods.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/ReshapedMethods.h \
+  /usr/include/eigen3/Eigen/src/Core/MatrixBase.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/CommonCwiseBinaryOps.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/MatrixCwiseUnaryOps.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/MatrixCwiseBinaryOps.h \
+  /usr/include/eigen3/Eigen/src/Core/EigenBase.h \
+  /usr/include/eigen3/Eigen/src/Core/Product.h \
+  /usr/include/eigen3/Eigen/src/Core/CoreEvaluators.h \
+  /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h \
+  /usr/include/eigen3/Eigen/src/Core/Assign.h \
+  /usr/include/eigen3/Eigen/src/Core/ArrayBase.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/ArrayCwiseUnaryOps.h \
+  /usr/include/eigen3/Eigen/src/Core/../plugins/ArrayCwiseBinaryOps.h \
+  /usr/include/eigen3/Eigen/src/Core/util/BlasUtil.h \
+  /usr/include/eigen3/Eigen/src/Core/DenseStorage.h \
+  /usr/include/eigen3/Eigen/src/Core/NestByValue.h \
+  /usr/include/eigen3/Eigen/src/Core/ReturnByValue.h \
+  /usr/include/eigen3/Eigen/src/Core/NoAlias.h \
+  /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h \
+  /usr/include/eigen3/Eigen/src/Core/Matrix.h \
+  /usr/include/eigen3/Eigen/src/Core/Array.h \
+  /usr/include/eigen3/Eigen/src/Core/CwiseTernaryOp.h \
+  /usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h \
+  /usr/include/eigen3/Eigen/src/Core/CwiseUnaryOp.h \
+  /usr/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h \
+  /usr/include/eigen3/Eigen/src/Core/CwiseUnaryView.h \
+  /usr/include/eigen3/Eigen/src/Core/SelfCwiseBinaryOp.h \
+  /usr/include/eigen3/Eigen/src/Core/Dot.h \
+  /usr/include/eigen3/Eigen/src/Core/StableNorm.h \
+  /usr/include/eigen3/Eigen/src/Core/Stride.h \
+  /usr/include/eigen3/Eigen/src/Core/MapBase.h \
+  /usr/include/eigen3/Eigen/src/Core/Map.h \
+  /usr/include/eigen3/Eigen/src/Core/Ref.h \
+  /usr/include/eigen3/Eigen/src/Core/Block.h \
+  /usr/include/eigen3/Eigen/src/Core/VectorBlock.h \
+  /usr/include/eigen3/Eigen/src/Core/IndexedView.h \
+  /usr/include/eigen3/Eigen/src/Core/Reshaped.h \
+  /usr/include/eigen3/Eigen/src/Core/Transpose.h \
+  /usr/include/eigen3/Eigen/src/Core/DiagonalMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/Diagonal.h \
+  /usr/include/eigen3/Eigen/src/Core/DiagonalProduct.h \
+  /usr/include/eigen3/Eigen/src/Core/Redux.h \
+  /usr/include/eigen3/Eigen/src/Core/Visitor.h \
+  /usr/include/eigen3/Eigen/src/Core/Fuzzy.h \
+  /usr/include/eigen3/Eigen/src/Core/Swap.h \
+  /usr/include/eigen3/Eigen/src/Core/CommaInitializer.h \
+  /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h \
+  /usr/include/eigen3/Eigen/src/Core/Solve.h \
+  /usr/include/eigen3/Eigen/src/Core/Inverse.h \
+  /usr/include/eigen3/Eigen/src/Core/SolverBase.h \
+  /usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/Transpositions.h \
+  /usr/include/eigen3/Eigen/src/Core/TriangularMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/SelfAdjointView.h \
+  /usr/include/eigen3/Eigen/src/Core/products/GeneralBlockPanelKernel.h \
+  /usr/include/eigen3/Eigen/src/Core/products/Parallelizer.h \
+  /usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h \
+  /usr/include/eigen3/Eigen/src/Core/products/GeneralMatrixVector.h \
+  /usr/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/SolveTriangular.h \
+  /usr/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h \
+  /usr/include/eigen3/Eigen/src/Core/products/SelfadjointMatrixVector.h \
+  /usr/include/eigen3/Eigen/src/Core/products/SelfadjointMatrixMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/products/SelfadjointProduct.h \
+  /usr/include/eigen3/Eigen/src/Core/products/SelfadjointRank2Update.h \
+  /usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h \
+  /usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/products/TriangularSolverMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/products/TriangularSolverVector.h \
+  /usr/include/eigen3/Eigen/src/Core/BandMatrix.h \
+  /usr/include/eigen3/Eigen/src/Core/CoreIterators.h \
+  /usr/include/eigen3/Eigen/src/Core/ConditionEstimator.h \
+  /usr/include/eigen3/Eigen/src/Core/BooleanRedux.h \
+  /usr/include/eigen3/Eigen/src/Core/Select.h \
+  /usr/include/eigen3/Eigen/src/Core/VectorwiseOp.h \
+  /usr/include/eigen3/Eigen/src/Core/PartialReduxEvaluator.h \
+  /usr/include/eigen3/Eigen/src/Core/Random.h \
+  /usr/include/eigen3/Eigen/src/Core/Replicate.h \
+  /usr/include/eigen3/Eigen/src/Core/Reverse.h \
+  /usr/include/eigen3/Eigen/src/Core/ArrayWrapper.h \
+  /usr/include/eigen3/Eigen/src/Core/StlIterators.h \
+  /usr/include/eigen3/Eigen/src/Core/GlobalFunctions.h \
+  /usr/include/eigen3/Eigen/src/Core/util/ReenableStupidWarnings.h \
+  /usr/include/eigen3/Eigen/LU \
+  /usr/include/eigen3/Eigen/src/misc/Kernel.h \
+  /usr/include/eigen3/Eigen/src/misc/Image.h \
+  /usr/include/eigen3/Eigen/src/LU/FullPivLU.h \
+  /usr/include/eigen3/Eigen/src/LU/PartialPivLU.h \
+  /usr/include/eigen3/Eigen/src/LU/Determinant.h \
+  /usr/include/eigen3/Eigen/src/LU/InverseImpl.h \
+  /usr/include/eigen3/Eigen/src/LU/arch/InverseSize4.h \
+  /usr/include/eigen3/Eigen/Cholesky /usr/include/eigen3/Eigen/Jacobi \
+  /usr/include/eigen3/Eigen/src/Jacobi/Jacobi.h \
+  /usr/include/eigen3/Eigen/src/Cholesky/LLT.h \
+  /usr/include/eigen3/Eigen/src/Cholesky/LDLT.h \
+  /usr/include/eigen3/Eigen/QR /usr/include/eigen3/Eigen/Householder \
+  /usr/include/eigen3/Eigen/src/Householder/Householder.h \
+  /usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h \
+  /usr/include/eigen3/Eigen/src/Householder/BlockHouseholder.h \
+  /usr/include/eigen3/Eigen/src/QR/HouseholderQR.h \
+  /usr/include/eigen3/Eigen/src/QR/FullPivHouseholderQR.h \
+  /usr/include/eigen3/Eigen/src/QR/ColPivHouseholderQR.h \
+  /usr/include/eigen3/Eigen/src/QR/CompleteOrthogonalDecomposition.h \
+  /usr/include/eigen3/Eigen/SVD \
+  /usr/include/eigen3/Eigen/src/misc/RealSvd2x2.h \
+  /usr/include/eigen3/Eigen/src/SVD/UpperBidiagonalization.h \
+  /usr/include/eigen3/Eigen/src/SVD/SVDBase.h \
+  /usr/include/eigen3/Eigen/src/SVD/JacobiSVD.h \
+  /usr/include/eigen3/Eigen/src/SVD/BDCSVD.h \
+  /usr/include/eigen3/Eigen/Geometry \
+  /usr/include/eigen3/Eigen/src/Geometry/OrthoMethods.h \
+  /usr/include/eigen3/Eigen/src/Geometry/EulerAngles.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Homogeneous.h \
+  /usr/include/eigen3/Eigen/src/Geometry/RotationBase.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Rotation2D.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Quaternion.h \
+  /usr/include/eigen3/Eigen/src/Geometry/AngleAxis.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Transform.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Translation.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Scaling.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h \
+  /usr/include/eigen3/Eigen/src/Geometry/ParametrizedLine.h \
+  /usr/include/eigen3/Eigen/src/Geometry/AlignedBox.h \
+  /usr/include/eigen3/Eigen/src/Geometry/Umeyama.h \
+  /usr/include/eigen3/Eigen/src/Geometry/arch/Geometry_SIMD.h \
+  /usr/include/eigen3/Eigen/Eigenvalues \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/Tridiagonalization.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/RealSchur.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/./HessenbergDecomposition.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/EigenSolver.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/./RealSchur.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/SelfAdjointEigenSolver.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/./Tridiagonalization.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/GeneralizedSelfAdjointEigenSolver.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/HessenbergDecomposition.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/ComplexSchur.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/ComplexEigenSolver.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/./ComplexSchur.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/RealQZ.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/GeneralizedEigenSolver.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/./RealQZ.h \
+  /usr/include/eigen3/Eigen/src/Eigenvalues/MatrixBaseEigenvalues.h \
+  /usr/include/eigen3/Eigen/StdVector \
+  /usr/include/eigen3/Eigen/src/StlSupport/StdVector.h \
+  /usr/include/eigen3/Eigen/src/StlSupport/details.h \
+  /usr/include/eigen3/unsupported/Eigen/NonLinearOptimization \
+  /usr/include/eigen3/unsupported/Eigen/../../Eigen/Core \
+  /usr/include/eigen3/unsupported/Eigen/../../Eigen/Jacobi \
+  /usr/include/eigen3/unsupported/Eigen/../../Eigen/QR \
+  /usr/include/eigen3/unsupported/Eigen/NumericalDiff \
+  /usr/include/eigen3/unsupported/Eigen/src/NumericalDiff/NumericalDiff.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/qrsolv.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/r1updt.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/r1mpyq.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/rwupdt.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/fdjac1.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/lmpar.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/dogleg.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/covar.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/chkder.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/HybridNonLinearSolver.h \
+  /usr/include/eigen3/unsupported/Eigen/src/NonLinearOptimization/LevenbergMarquardt.h \
+  /usr/include/eigen3/Eigen/Sparse /usr/include/eigen3/Eigen/SparseCore \
+  /usr/lib/llvm-18/bin/../include/c++/v1/map \
+  /usr/lib/llvm-18/bin/../include/c++/v1/__tree \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseUtil.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseMatrixBase.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/../plugins/CommonCwiseUnaryOps.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/../plugins/CommonCwiseBinaryOps.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/../plugins/MatrixCwiseUnaryOps.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/../plugins/MatrixCwiseBinaryOps.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/../plugins/BlockMethods.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseAssign.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/CompressedStorage.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/AmbiVector.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseCompressedBase.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseMatrix.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseMap.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/MappedSparseMatrix.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseVector.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseRef.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseCwiseUnaryOp.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseCwiseBinaryOp.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseTranspose.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseBlock.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseDot.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseRedux.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseView.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseDiagonalProduct.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/ConservativeSparseSparseProduct.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseSparseProductWithPruning.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseProduct.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseDenseProduct.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseSelfAdjointView.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseTriangularView.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/TriangularSolver.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparsePermutation.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseFuzzy.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseSolverBase.h \
+  /usr/include/eigen3/Eigen/OrderingMethods \
+  /usr/include/eigen3/Eigen/src/OrderingMethods/Amd.h \
+  /usr/include/eigen3/Eigen/src/OrderingMethods/Ordering.h \
+  /usr/include/eigen3/Eigen/src/OrderingMethods/Eigen_Colamd.h \
+  /usr/include/eigen3/Eigen/SparseCholesky \
+  /usr/include/eigen3/Eigen/src/SparseCholesky/SimplicialCholesky.h \
+  /usr/include/eigen3/Eigen/src/SparseCholesky/SimplicialCholesky_impl.h \
+  /usr/include/eigen3/Eigen/SparseLU \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_gemm_kernel.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_Structs.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_SupernodalMatrix.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLUImpl.h \
+  /usr/include/eigen3/Eigen/src/SparseCore/SparseColEtree.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_Memory.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_heap_relax_snode.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_relax_snode.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_pivotL.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_panel_dfs.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_kernel_bmod.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_panel_bmod.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_column_dfs.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_column_bmod.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_copy_to_ucol.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_pruneL.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU_Utils.h \
+  /usr/include/eigen3/Eigen/src/SparseLU/SparseLU.h \
+  /usr/include/eigen3/Eigen/SparseQR \
+  /usr/include/eigen3/Eigen/src/SparseQR/SparseQR.h \
+  /usr/include/eigen3/Eigen/IterativeLinearSolvers \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/SolveWithGuess.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/IterativeSolverBase.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/BasicPreconditioners.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/ConjugateGradient.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/LeastSquareConjugateGradient.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/BiCGSTAB.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/IncompleteLUT.h \
+  /usr/include/eigen3/Eigen/src/IterativeLinearSolvers/IncompleteCholesky.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/list \
+  /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/include/VirtualSensor.h \
+  /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/include/FreeImageHelper.h \
+  /usr/include/FreeImage.h \
+  /usr/lib/llvm-18/bin/../include/c++/v1/inttypes.h \
+  /usr/lib/llvm-18/lib/clang/18/include/inttypes.h \
+  /usr/include/inttypes.h

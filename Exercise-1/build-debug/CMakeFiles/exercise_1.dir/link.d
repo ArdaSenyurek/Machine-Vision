@@ -2,8 +2,8 @@ exercise_1: \
   /lib/x86_64-linux-gnu/Scrt1.o \
   /lib/x86_64-linux-gnu/crti.o \
   /usr/bin/../lib/gcc/x86_64-linux-gnu/13/crtbeginS.o \
-  CMakeFiles/exercise_1.dir/main.cpp.o \
-  CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o \
+  CMakeFiles/exercise_1.dir/src/main.cpp.o \
+  CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o \
   /lib/x86_64-linux-gnu/libfreeimage.so \
   /lib/x86_64-linux-gnu/libc++.so \
   /lib/x86_64-linux-gnu/libc++.so \
@@ -67,9 +67,9 @@ exercise_1: \
 
 /usr/bin/../lib/gcc/x86_64-linux-gnu/13/crtbeginS.o:
 
-CMakeFiles/exercise_1.dir/main.cpp.o:
+CMakeFiles/exercise_1.dir/src/main.cpp.o:
 
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o:
+CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o:
 
 /lib/x86_64-linux-gnu/libfreeimage.so:
 

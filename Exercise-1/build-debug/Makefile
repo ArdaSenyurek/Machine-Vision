@@ -129,53 +129,53 @@ exercise_1/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/build
 .PHONY : exercise_1/fast
 
-FreeImageHelper.o: FreeImageHelper.cpp.o
-.PHONY : FreeImageHelper.o
+src/FreeImageHelper.o: src/FreeImageHelper.cpp.o
+.PHONY : src/FreeImageHelper.o
 
 # target to build an object file
-FreeImageHelper.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o
-.PHONY : FreeImageHelper.cpp.o
+src/FreeImageHelper.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o
+.PHONY : src/FreeImageHelper.cpp.o
 
-FreeImageHelper.i: FreeImageHelper.cpp.i
-.PHONY : FreeImageHelper.i
+src/FreeImageHelper.i: src/FreeImageHelper.cpp.i
+.PHONY : src/FreeImageHelper.i
 
 # target to preprocess a source file
-FreeImageHelper.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.i
-.PHONY : FreeImageHelper.cpp.i
+src/FreeImageHelper.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.i
+.PHONY : src/FreeImageHelper.cpp.i
 
-FreeImageHelper.s: FreeImageHelper.cpp.s
-.PHONY : FreeImageHelper.s
+src/FreeImageHelper.s: src/FreeImageHelper.cpp.s
+.PHONY : src/FreeImageHelper.s
 
 # target to generate assembly for a file
-FreeImageHelper.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.s
-.PHONY : FreeImageHelper.cpp.s
+src/FreeImageHelper.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.s
+.PHONY : src/FreeImageHelper.cpp.s
 
-main.o: main.cpp.o
-.PHONY : main.o
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
 
 # target to build an object file
-main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/main.cpp.o
-.PHONY : main.cpp.o
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
 
-main.i: main.cpp.i
-.PHONY : main.i
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/main.cpp.i
-.PHONY : main.cpp.i
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/main.cpp.s
-.PHONY : main.cpp.s
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/exercise_1.dir/build.make CMakeFiles/exercise_1.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
 # Help Target
 help:
@@ -186,12 +186,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... exercise_1"
-	@echo "... FreeImageHelper.o"
-	@echo "... FreeImageHelper.i"
-	@echo "... FreeImageHelper.s"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
+	@echo "... src/FreeImageHelper.o"
+	@echo "... src/FreeImageHelper.i"
+	@echo "... src/FreeImageHelper.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 .PHONY : help
 
 

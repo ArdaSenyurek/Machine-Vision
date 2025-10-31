@@ -1,9 +1,9 @@
 file(REMOVE_RECURSE
   "CMakeFiles/exercise_1.dir/link.d"
-  "CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o"
-  "CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o.d"
-  "CMakeFiles/exercise_1.dir/main.cpp.o"
-  "CMakeFiles/exercise_1.dir/main.cpp.o.d"
+  "CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o"
+  "CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o.d"
+  "CMakeFiles/exercise_1.dir/src/main.cpp.o"
+  "CMakeFiles/exercise_1.dir/src/main.cpp.o.d"
   "exercise_1"
   "exercise_1.pdb"
 )
