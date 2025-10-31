@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/FreeImageHelper.cpp" "CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o" "gcc" "CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o.d"
-  "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/main.cpp" "CMakeFiles/exercise_1.dir/main.cpp.o" "gcc" "CMakeFiles/exercise_1.dir/main.cpp.o.d"
+  "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/FreeImageHelper.cpp" "CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o" "gcc" "CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o.d"
+  "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/main.cpp" "CMakeFiles/exercise_1.dir/src/main.cpp.o" "gcc" "CMakeFiles/exercise_1.dir/src/main.cpp.o.d"
   "" "exercise_1" "gcc" "CMakeFiles/exercise_1.dir/link.d"
   )
 

@@ -1,7 +1,6 @@
 cmake_minimum_required(VERSION 3.6)
 
 set(CMAKE_CONFIGURATION_TYPES Debug Release CACHE TYPE INTERNAL FORCE)
-
 project(exercise_1)
 
 # Options
@@ -24,20 +23,28 @@ set(CMAKE_CXX_STANDARD 14)
 
 find_package(Eigen3 REQUIRED)
 
-set(HEADERS 
-    Eigen.h
-    FreeImageHelper.h
-    VirtualSensor.h
+# Updated paths
+set(HEADERS
+    include/Eigen.h
+    include/FreeImageHelper.h
+    include/VirtualSensor.h
 )
 
 set(SOURCES
-    main.cpp
-    FreeImageHelper.cpp
+    src/main.cpp
+    src/FreeImageHelper.cpp
 )
 
 link_directories(${FreeImage_LIBRARY_DIR})
+
 add_executable(exercise_1 ${HEADERS} ${SOURCES})
-target_include_directories(exercise_1 PUBLIC ${EIGEN3_INCLUDE_DIR} ${FreeImage_INCLUDE_DIR})
+
+target_include_directories(exercise_1 PUBLIC
+    ${EIGEN3_INCLUDE_DIR}
+    ${FreeImage_INCLUDE_DIR}
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
+)
+
 target_link_libraries(exercise_1 general Eigen3::Eigen freeimage)
 
 if(WIN32)
@@ -50,4 +57,4 @@ if(WIN32)
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${FreeImage_LIBRARY_DIR}/FreeImage.dll"
             ${CMAKE_BINARY_DIR})
-endif(WIN32)
+endif(WIN32)

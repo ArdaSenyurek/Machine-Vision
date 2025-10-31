@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/clang++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -isystem /usr/include/eigen3
+CXX_INCLUDES = -I"/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/include" -isystem /usr/include/eigen3
 
 CXX_FLAGS = -stdlib=libc++ -O3 -DNDEBUG -std=gnu++14
 

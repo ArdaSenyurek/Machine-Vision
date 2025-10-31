@@ -72,44 +72,44 @@ include CMakeFiles/exercise_1.dir/flags.make
 CMakeFiles/exercise_1.dir/codegen:
 .PHONY : CMakeFiles/exercise_1.dir/codegen
 
-CMakeFiles/exercise_1.dir/main.cpp.o: CMakeFiles/exercise_1.dir/flags.make
-CMakeFiles/exercise_1.dir/main.cpp.o: /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/main.cpp
-CMakeFiles/exercise_1.dir/main.cpp.o: CMakeFiles/exercise_1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/build-release/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/exercise_1.dir/main.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exercise_1.dir/main.cpp.o -MF CMakeFiles/exercise_1.dir/main.cpp.o.d -o CMakeFiles/exercise_1.dir/main.cpp.o -c "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/main.cpp"
+CMakeFiles/exercise_1.dir/src/main.cpp.o: CMakeFiles/exercise_1.dir/flags.make
+CMakeFiles/exercise_1.dir/src/main.cpp.o: /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/src/main.cpp
+CMakeFiles/exercise_1.dir/src/main.cpp.o: CMakeFiles/exercise_1.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/build-release/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/exercise_1.dir/src/main.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exercise_1.dir/src/main.cpp.o -MF CMakeFiles/exercise_1.dir/src/main.cpp.o.d -o CMakeFiles/exercise_1.dir/src/main.cpp.o -c "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/main.cpp"
 
-CMakeFiles/exercise_1.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exercise_1.dir/main.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/main.cpp" > CMakeFiles/exercise_1.dir/main.cpp.i
+CMakeFiles/exercise_1.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exercise_1.dir/src/main.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/main.cpp" > CMakeFiles/exercise_1.dir/src/main.cpp.i
 
-CMakeFiles/exercise_1.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exercise_1.dir/main.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/main.cpp" -o CMakeFiles/exercise_1.dir/main.cpp.s
+CMakeFiles/exercise_1.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exercise_1.dir/src/main.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/main.cpp" -o CMakeFiles/exercise_1.dir/src/main.cpp.s
 
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: CMakeFiles/exercise_1.dir/flags.make
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/FreeImageHelper.cpp
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o: CMakeFiles/exercise_1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/build-release/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o -MF CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o.d -o CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o -c "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/FreeImageHelper.cpp"
+CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o: CMakeFiles/exercise_1.dir/flags.make
+CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o: /home/ardasenyurek/TUM/3D\ Scanning/Ex2/Exercise-1/src/FreeImageHelper.cpp
+CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o: CMakeFiles/exercise_1.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/build-release/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o -MF CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o.d -o CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o -c "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/FreeImageHelper.cpp"
 
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/FreeImageHelper.cpp" > CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.i
+CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/FreeImageHelper.cpp" > CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.i
 
-CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/FreeImageHelper.cpp" -o CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.s
+CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/ardasenyurek/TUM/3D Scanning/Ex2/Exercise-1/src/FreeImageHelper.cpp" -o CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.s
 
 # Object files for target exercise_1
 exercise_1_OBJECTS = \
-"CMakeFiles/exercise_1.dir/main.cpp.o" \
-"CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o"
+"CMakeFiles/exercise_1.dir/src/main.cpp.o" \
+"CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o"
 
 # External object files for target exercise_1
 exercise_1_EXTERNAL_OBJECTS =
 
-exercise_1: CMakeFiles/exercise_1.dir/main.cpp.o
-exercise_1: CMakeFiles/exercise_1.dir/FreeImageHelper.cpp.o
+exercise_1: CMakeFiles/exercise_1.dir/src/main.cpp.o
+exercise_1: CMakeFiles/exercise_1.dir/src/FreeImageHelper.cpp.o
 exercise_1: CMakeFiles/exercise_1.dir/build.make
 exercise_1: CMakeFiles/exercise_1.dir/compiler_depend.ts
 exercise_1: CMakeFiles/exercise_1.dir/link.txt
