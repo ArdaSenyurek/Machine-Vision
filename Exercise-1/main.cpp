@@ -34,7 +34,6 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
 	float edgeThreshold = 0.01f; // 1cm
 
 
-	// TODO: Get number of vertices
 	unsigned int nVertices = height * width;
 
 
@@ -91,10 +90,6 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
               << 0 << " " << 0 << " " << 0 << " " << 0 << std::endl;
     }
   }
-
-
-	std::cout << "# list of faces" << std::endl;
-	std::cout << "# nVerticesPerFace idx0 idx1 idx2 ..." << std::endl;
   for(const auto& f : faces) {
       outFile << 3 << " " <<  f[0] << " " << f[1] << " " << f[2] << std::endl;
   }
