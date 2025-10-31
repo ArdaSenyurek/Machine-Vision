@@ -13,9 +13,22 @@ struct Vertex
 	Vector4f position;
 	// color stored as 4 unsigned char
 	Vector4uc color;
+
+  bool isValid() { return position.x() != MINF; }
 };
 
+bool isTriangleValid(const Vector4i& triangleIndex, const Vertex* const vertices, const float& threshold) {
+  const Vector4f& v0 = vertices[triangleIndex[0]].position;
+  const Vector4f& v1 = vertices[triangleIndex[1]].position;
+  const Vector4f& v2 = vertices[triangleIndex[2]].position;
 
+
+  float e0 = (v0 - v1).norm();
+  float e1 = (v1 - v2).norm();
+  float e2 = (v0 - v2).norm();
+  return !(e0 >= threshold || e1 >= threshold || e2 >= threshold);
+}
+    
 bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const std::string& filename)
 {
 	float edgeThreshold = 0.01f; // 1cm
@@ -24,10 +37,27 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
 	// TODO: Get number of vertices
 	unsigned int nVertices = height * width;
 
-	// TODO: Determine number of valid faces
-	unsigned nFaces = 0;
 
+  std::vector<Vector4i> faces;
+  faces.reserve(nVertices*2);
+  for(int idx = 0; idx < nVertices; ++idx) {
+    int v = idx / width;
+    int u = idx % width;
+    if(u == width - 1 || v == height -1) continue;
 
+    int bot = idx + width;
+    int right = idx + 1;
+    if (vertices[idx].isValid() && vertices[bot].isValid() && vertices[right].isValid()) {
+      faces.emplace_back(idx,bot,right, 1);
+    }
+
+    int bottomRight = bot + 1;
+    if (vertices[bottomRight].isValid() && vertices[bot].isValid() && vertices[right].isValid()) {
+      faces.emplace_back(bottomRight, right, bot, 1);
+    }
+  }
+	unsigned nFaces = faces.size();
+  
 	// Write off file
 	std::ofstream outFile(filename);
 	if (!outFile.is_open()) return false;
@@ -37,11 +67,7 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
 
 	outFile << "# numVertices numFaces numEdges" << std::endl;
 
-	//outFile << nVertices << " " << nFaces << " 0" << std::endl;
-	outFile << nVertices << " " << 0 << " 0" << std::endl;
-	outFile << "# X Y Z R G B A" << std::endl;
-
-	// TODO: save vertices
+	outFile << nVertices << " " << nFaces << " 0" << std::endl;
 
   for(int i = 0; i < width * height; ++i) {
     float x = vertices[i].position.x();
@@ -63,9 +89,12 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
   }
 
 
-	// TODO: save valid faces
-	//std::cout << "# list of faces" << std::endl;
-	//std::cout << "# nVerticesPerFace idx0 idx1 idx2 ..." << std::endl;
+	std::cout << "# list of faces" << std::endl;
+	std::cout << "# nVerticesPerFace idx0 idx1 idx2 ..." << std::endl;
+  for(const auto& f : faces) {
+    //if(isTriangleValid(f, vertices, edgeThreshold))
+      outFile << 3 << " " <<  f[0] << " " << f[1] << " " << f[2] << std::endl;
+  }
 
 
 	// close file
@@ -129,10 +158,12 @@ int main()
 
         Vector3f cameraPosOfVert = depthVal * depthIntrinsicsInv * imageCoord;
         vertices[i].position = trajectory * cameraPosOfVert.homogeneous();
-        BYTE r = colorMap[i + 0];
-        BYTE g = colorMap[i + 1];
-        BYTE b = colorMap[i + 2];
-        BYTE x = colorMap[i + 3];
+
+        int j = i * 4;
+        BYTE r = colorMap[j + 0];
+        BYTE g = colorMap[j + 1];
+        BYTE b = colorMap[j + 2];
+        BYTE x = colorMap[j + 3];
 
         vertices[i].color = Vector4uc((int) r,(int) g,(int) b, (int) x);
       }
