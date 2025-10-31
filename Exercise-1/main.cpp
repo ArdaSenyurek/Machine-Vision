@@ -44,16 +44,20 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
     int v = idx / width;
     int u = idx % width;
     if(u == width - 1 || v == height -1) continue;
-
+    
     int bot = idx + width;
     int right = idx + 1;
     if (vertices[idx].isValid() && vertices[bot].isValid() && vertices[right].isValid()) {
-      faces.emplace_back(idx,bot,right, 1);
+      
+
+      if(isTriangleValid(Vector4i(idx, bot, right, 1), vertices, edgeThreshold))
+        faces.emplace_back(idx,bot,right, 1);
     }
 
     int bottomRight = bot + 1;
     if (vertices[bottomRight].isValid() && vertices[bot].isValid() && vertices[right].isValid()) {
-      faces.emplace_back(bottomRight, right, bot, 1);
+      if(isTriangleValid(Vector4i(bottomRight, right, bot, 1), vertices, edgeThreshold))
+        faces.emplace_back(bottomRight, right, bot, 1);
     }
   }
 	unsigned nFaces = faces.size();
@@ -92,7 +96,6 @@ bool WriteMesh(Vertex* vertices, unsigned int width, unsigned int height, const 
 	std::cout << "# list of faces" << std::endl;
 	std::cout << "# nVerticesPerFace idx0 idx1 idx2 ..." << std::endl;
   for(const auto& f : faces) {
-    //if(isTriangleValid(f, vertices, edgeThreshold))
       outFile << 3 << " " <<  f[0] << " " << f[1] << " " << f[2] << std::endl;
   }
 
@@ -157,7 +160,7 @@ int main()
         Vector3f imageCoord(u,v,1);
 
         Vector3f cameraPosOfVert = depthVal * depthIntrinsicsInv * imageCoord;
-        vertices[i].position = trajectory * cameraPosOfVert.homogeneous();
+        vertices[i].position = trajectoryInv * cameraPosOfVert.homogeneous();
 
         int j = i * 4;
         BYTE r = colorMap[j + 0];
