@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/exercise_2.dir/link.d CMakeFiles/exercise_2.dir/src/Volume.cpp.o CMakeFiles/exercise_2.dir/src/main.cpp.o -o exercise_2

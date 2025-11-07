@@ -23,7 +23,8 @@ public:
 	double Eval(const Eigen::Vector3d& _x)
 	{
 		// TODO: implement the implicit sphere formula using the member variables m_center and m_radius
-		return 0.0;
+    double ret = (_x - m_center).squaredNorm() - m_radius * m_radius;
+		return ret;
 	}
 
 private:
@@ -42,7 +43,18 @@ public:
 	double Eval(const Eigen::Vector3d& _x)
 	{
 		// TODO: implement the implicit torus formula using the  variables m_center, m_radius (radius of the ring) and the radius m_a (small radius)
-		return 0.0;
+    Eigen::Vector3d local = _x - m_center;
+
+    double dist_xy_sq = local.x() * local.x() + local.y() * local.y();
+
+    double R = m_radius;
+
+    double r = m_a;
+
+    double F = std::pow(dist_xy_sq + local.z() * local.z() + R * R - r * r, 2)
+             - 4.0 * R * R * dist_xy_sq;
+
+    return F;
 	}
 
 private:
@@ -70,7 +82,7 @@ public:
 		Eigen::Vector3f n = m_pointcloud.GetNormals()[idx];
 
 		// TODO: implement the evaluation using Hoppe's method (see lecture slides)
-		return 0.0;
+		return n.dot(x-p);
 	}
 
 private:
@@ -136,9 +148,15 @@ public:
 		// TODO: eval the RBF function based on the coefficents stored in m_coefficents (see lecture slides)
 		// the first m_numCenters entries contain the coefficients of the kernels (that can be evaluated using EvalBasis())
 		// the following parameters are the coeffients for the linear and the constant part
+
 		double result = 0.0;
-
-
+    for(unsigned int i = 0; i < m_numCenters; ++i){
+      result += m_coefficents[i] * EvalBasis((m_funcSamp.m_pos[i]- _x).norm());
+    }
+    Eigen::Vector3d b = m_coefficents.segment(m_coefficents.size() - 4, 3);
+    double d = m_coefficents[m_coefficents.size() - 1];                     
+    result += b.dot(_x) + d;
+      
 		return result;
 	}
 
@@ -152,7 +170,7 @@ private:
 	void CompResidual()
 	{
 		double residual = 0;
-		for (int x = 0; x < m_numCenters; x++)
+		for (unsigned int x = 0; x < m_numCenters; x++)
 		{
 			Vector3d pt = m_funcSamp.m_pos[x];
 			residual += fabs(Eval(pt) - m_funcSamp.m_val[x]);
@@ -169,8 +187,8 @@ private:
 		m_systemMatrix.setZero();
 		m_rhs.setZero();
 
-		for (int i = 0; i<m_numCenters; i++) {
-			for (int j = 0; j<m_numCenters; j++) m_systemMatrix(i, j) = phi(i, j);
+		for (unsigned int i = 0; i<m_numCenters; i++) {
+			for (unsigned int j = 0; j<m_numCenters; j++) m_systemMatrix(i, j) = phi(i, j);
 
 			m_systemMatrix.row(i).segment(m_numCenters, 3) = m_funcSamp.m_pos[i];
 			m_systemMatrix.row(i)(m_numCenters + 3) = 1;
@@ -268,9 +286,15 @@ public:
 		// the following parameters are the coeffients for the linear and the constant part
 		// the centers of the RBFs are the first m_numCenters sample points (use m_funcSamp.m_pos[i] to access them)
 		// hint: Eigen provides a norm() function to compute the l2-norm of a vector (e.g. see macro phi(i,j))
+
 		double result = 0.0;
-
-
+    for(unsigned int i = 0; i < m_numCenters; ++i){
+      result += m_coefficents[i] * EvalBasis((m_funcSamp.m_pos[i]- _x).norm());
+    }
+    Eigen::Vector3d b = m_coefficents.segment(m_coefficents.size() - 4, 3);
+    double d = m_coefficents[m_coefficents.size() - 1];                     
+    result += b.dot(_x) + d;
+      
 		return result;
 	}
 
@@ -296,8 +320,34 @@ private:
 		// you can access matrix elements using for example A(i,j) for the i-th row and j-th column
 		// similar you access the elements of the vector b, e.g. b(i) for the i-th element
 
+    for (unsigned int i = 0; i < m_numCenters; ++i)
+    {
+        for (unsigned int j = 0; j < m_numCenters; ++j)
+            A(i, j) = phi(i, j); 
 
+        A(i, m_numCenters + 0) = m_funcSamp.m_pos[i].x();
+        A(i, m_numCenters + 1) = m_funcSamp.m_pos[i].y();
+        A(i, m_numCenters + 2) = m_funcSamp.m_pos[i].z();
+        A(i, m_numCenters + 3) = 1.0;
 
+        b(i) = 0.0;
+    }
+
+    for (unsigned int i = 0; i < m_numCenters; ++i)
+    {
+        // I put this because I need to build the second portion of the A matrix basically
+        int row = i + m_numCenters;
+        Eigen::Vector3d qi = m_funcSamp.m_pos[i + m_numCenters]; 
+        for (unsigned int j = 0; j < m_numCenters; ++j){
+            A(row, j) = EvalBasis((qi - m_funcSamp.m_pos[j]).norm());
+        }
+        A(row, m_numCenters + 0) = qi.x();
+        A(row, m_numCenters + 1) = qi.y();
+        A(row, m_numCenters + 2) = qi.z();
+        A(row, m_numCenters + 3) = 1.0;
+
+        b(row) = m_funcSamp.m_val[i + m_numCenters];
+    }
 
 		// build the system matrix and the right hand side of the normal equation
 		m_systemMatrix = A.transpose() * A;

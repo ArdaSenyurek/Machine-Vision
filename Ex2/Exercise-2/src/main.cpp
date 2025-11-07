@@ -1,22 +1,45 @@
 #include <iostream>
-
+#include <string>
 #include "Eigen.h"
 #include "ImplicitSurface.h"
 #include "Volume.h"
 #include "MarchingCubes.h"
 
-int main()
-{
-	std::string filenameIn = "../../Data/normalized.pcb";
-	std::string filenameOut = "result.off";
+int main(int argc, char** argv){
+
+  std::string surfaceType = "sphere";
+
+  const std::string baseData = "../../Data/";
+  const std::string defaultPCB = baseData + "normalized.pcb";
+
+  if (argc > 1) surfaceType = argv[1];
+
+  std::cout << "Selected surface: " << surfaceType << "\n";
+
+
+  std::string filenameOut = std::string(argv[1]) + ".off";
+  std::cout << "Output file: " << filenameOut << "\n";
 
 	// implicit surface
 	ImplicitSurface* surface;
-	// TODO: you have to switch between these surface types
-	surface = new Sphere(Eigen::Vector3d(0.5, 0.5, 0.5), 0.4);
-	//surface = new Torus(Eigen::Vector3d(0.5, 0.5, 0.5), 0.4, 0.1);
-	//surface = new Hoppe(filenameIn);
-	//surface = new RBF(filenameIn);
+
+  if (surfaceType == "sphere") {
+      surface = new Sphere(Eigen::Vector3d(0.5, 0.5, 0.5), 0.4);
+  } 
+  else if (surfaceType == "torus") {
+      surface = new Torus(Eigen::Vector3d(0.5, 0.5, 0.5), 0.4, 0.1);
+  } 
+  else if (surfaceType == "hoppe") {
+      surface = new Hoppe(defaultPCB);
+  } 
+  else if (surfaceType == "rbf") {
+      surface = new RBF(defaultPCB);
+  } 
+  else {
+      std::cerr << "Unknown surface type: " << surfaceType << "\n";
+      std::cerr << "Available surface types: sphere, torus, hoppe, rbf\n";
+      return EXIT_FAILURE;
+  }
 
 	// fill volume with signed distance values
 	unsigned int mc_res = 50; // resolution of the grid, for debugging you can reduce the resolution (-> faster)

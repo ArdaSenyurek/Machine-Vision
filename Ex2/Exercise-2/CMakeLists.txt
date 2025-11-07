@@ -1,35 +1,34 @@
-cmake_minimum_required(VERSION 3.6)
-
-set(CMAKE_CONFIGURATION_TYPES Debug Release CACHE TYPE INTERNAL FORCE)
+cmake_minimum_required(VERSION 3.10)
 
 project(exercise_2)
 
-# Options
+# C++ settings
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Paths
 set(LIBRARY_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../Libs CACHE PATH "Path to lib folder")
 set(Eigen3_DIR ${LIBRARY_DIR}/Eigen/share/eigen3/cmake CACHE PATH "Path to installed Eigen")
 
-# Set C++ flags
-set(CMAKE_CXX_STANDARD 14)
-
+# Find Eigen
 find_package(Eigen3 REQUIRED)
 
-# Define header and source files
-set(HEADERS
-    Eigen.h
-    ImplicitSurface.h
-    MarchingCubes.h
-    Volume.h
+# Include directories
+include_directories(
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
+    ${EIGEN3_INCLUDE_DIR}
 )
 
-set(SOURCES
-    main.cpp
-    Volume.cpp
-)
+# Source and header files
+file(GLOB_RECURSE SOURCES ${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp)
+file(GLOB_RECURSE HEADERS ${CMAKE_CURRENT_SOURCE_DIR}/include/*.h)
 
-add_executable(exercise_2 ${HEADERS} ${SOURCES})
-target_include_directories(exercise_2 PUBLIC ${EIGEN3_INCLUDE_DIR})
+# Executable
+add_executable(exercise_2 ${SOURCES} ${HEADERS})
+
+# Link libraries
 target_link_libraries(exercise_2 Eigen3::Eigen)
 
-# Visual Studio properties
-set_property(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT exercise_2)
-set_property(TARGET exercise_2 PROPERTY VS_DEBUGGER_WORKING_DIRECTORY ${CMAKE_BINARY_DIR}/)
+# Compiler warnings (good habit)
+target_compile_options(exercise_2 PRIVATE -Wall -Wextra -pedantic)
+
