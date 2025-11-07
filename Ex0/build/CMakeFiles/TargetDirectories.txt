@@ -1,0 +1,4 @@
+/home/ardasenyurek/TUM/3D Scanning/Exercise-0/build/CMakeFiles/lib.dir
+/home/ardasenyurek/TUM/3D Scanning/Exercise-0/build/CMakeFiles/app.dir
+/home/ardasenyurek/TUM/3D Scanning/Exercise-0/build/CMakeFiles/edit_cache.dir
+/home/ardasenyurek/TUM/3D Scanning/Exercise-0/build/CMakeFiles/rebuild_cache.dir
